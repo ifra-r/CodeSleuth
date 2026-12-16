@@ -1,0 +1,44 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# CodeGraph generated data
+.codegraph/*.db
+.codegraph/*.db-*
+.codegraph/*.sqlite
+.codegraph/*.sqlite3
+.codegraph/repos/
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/node_modules/ 
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
